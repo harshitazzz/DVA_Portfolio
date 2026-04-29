@@ -9,7 +9,7 @@ export const personalInfo = {
   github: "https://github.com/harshitazzz",
   linkedin: "https://www.linkedin.com/in/harshita-maheshwari-96b02b289/",
   kaggle: "https://www.kaggle.com/hersheyschocochips",
-  avatar: "https://avatars.githubusercontent.com/u/188950789?v=4"
+  avatar: "https://avatars.githubusercontent.com/u/180215319?v=4"
 };
 
 export const projects = [
