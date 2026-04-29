@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import ProjectSection from './components/ProjectSection';
 import Skills from './components/Skills';
 import Footer from './components/Footer';
+import { education } from './data/portfolioData';
 
 function App() {
   return (
@@ -15,14 +16,16 @@ function App() {
         <Skills />
         <section id="education" className="container">
           <h2>Education</h2>
-          <div className="glass" style={{ padding: '2.5rem' }}>
-            <h3 style={{ fontSize: '1.5rem', color: 'var(--primary)', marginBottom: '0.5rem' }}>B.Tech in Computer Science / Data Science</h3>
-            <p style={{ fontSize: '1.1rem', marginBottom: '1rem' }}>Rishihood University, Sonipat</p>
-            <div style={{ display: 'flex', justifyContent: 'space-between', color: 'var(--text-muted)' }}>
-              <span>2024 – 2028</span>
-              <span style={{ fontWeight: 600, color: 'var(--secondary)' }}>CGPA: 8.9 / 10.0</span>
+          {education.map((edu, index) => (
+            <div key={index} className="glass" style={{ padding: '2.5rem', marginBottom: '1.5rem' }}>
+              <h3 style={{ fontSize: '1.5rem', color: 'var(--primary)', marginBottom: '0.5rem' }}>{edu.degree}</h3>
+              <p style={{ fontSize: '1.1rem', marginBottom: '1rem' }}>{edu.school}</p>
+              <div style={{ display: 'flex', justifyContent: 'space-between', color: 'var(--text-muted)' }}>
+                <span>{edu.duration}</span>
+                <span style={{ fontWeight: 600, color: 'var(--secondary)' }}>{edu.details}</span>
+              </div>
             </div>
-          </div>
+          ))}
         </section>
       </main>
       <Footer />
