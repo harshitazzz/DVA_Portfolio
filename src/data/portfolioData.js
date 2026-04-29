@@ -1,42 +1,42 @@
 export const personalInfo = {
-  name: "Vani Rudra",
-  username: "vanosaur",
+  name: "Harshita Maheshwari",
+  username: "harshitazzz",
   title: "Data Science Student & Analyst",
   bio: "Turning raw data into meaningful stories—where complexity fades and clarity drives every decision. I believe true value lies not just in data itself, but in the insights we uncover and the impact we create from it.",
-  email: "vani.rudra2024@nst.rishihood.edu.in",
-  phone: "8459289906",
+  email: "harshitamaheshwari321@gmail.com",
+  phone: "8295898722",
   location: "India, Asia",
-  github: "https://github.com/vanosaur",
-  linkedin: "https://www.linkedin.com/in/vani-rudra-/",
-  kaggle: "https://www.kaggle.com/vanirudra",
+  github: "https://github.com/harshitazzz",
+  linkedin: "https://www.linkedin.com/in/harshita-maheshwari-96b02b289/",
+  kaggle: "https://www.kaggle.com/hersheyschocochips",
   avatar: "https://avatars.githubusercontent.com/u/188950789?v=4"
 };
 
 export const projects = [
   {
     id: 1,
-    title: "Crime Trend & Risk Analysis",
+    title: "Loan Default Risk Analysis",
     category: "excel",
     tech: ["Google Sheets", "Data Cleaning", "EDA", "Dashboarding"],
-    description: "Analysis of district-wise IPC crime data (2001–2012) to identify trends, hotspots, and growth patterns for data-driven policing and resource allocation.",
-    link: "https://github.com/Kushal425/DVA_Capstone_Sec-A_G2",
+    description: "Analyzed 14,000+ loan records to identify default risk patterns and high-risk borrower segments. Developed interactive KPI dashboards with borrower segmentation, trend analysis, and actionable insights to support data-driven decision-making for loan approval and risk mitigation strategies.",
+    link: "https://github.com/chinmay7980/SectionA_Group12_Loan_Default_Risk_Analysis_Dashboard",
     image: "./assets/excel.png"
   },
   {
     id: 2,
-    title: "Air Quality Intelligence",
+    title: "Police Shootings Data Analysis",
     category: "python",
     tech: ["Python", "Pandas", "EDA", "Tableau", "Visualization"],
-    description: "Analyzed PM2.5 trends across 29 Indian cities to identify pollution patterns, variability, and high-risk regions. Built an interactive Tableau dashboard.",
-    link: "https://github.com/3ncryptor/DVA_Capstone_2",
-    image: "https://images.unsplash.com/photo-1590210315325-d41f1775178b?auto=format&fit=crop&q=80&w=800" // Placeholder for now
+    description: "I built an interactive Tableau dashboard to analyze police shootings in the United States. The dashboard provides insights into key patterns such as the distribution of incidents across racial groups (Black and White populations), age demographics of individuals involved, and temporal trends in the data.",
+    link: "https://github.com/Ranvendra/A_G8_PoliceShootingsAnalysis",
+    image: "https://images.unsplash.com/photo-1590210315325-d41f1775178b?auto=format&fit=crop&q=80&w=800"
   }
 ];
 
 export const skills = {
   programming: ["Python", "SQL", "JavaScript", "HTML/CSS"],
   dataAnalysis: ["Pandas", "NumPy", "Scikit-learn", "SciPy", "Statsmodels"],
-  databases: ["MySQL", "PostgreSQL", "MongoDB"],
+  databases: ["MySQL", "MongoDB"],
   visualization: ["Tableau", "Excel", "Matplotlib", "Seaborn"],
   tools: ["Git", "GitHub", "Jupyter", "VS Code", "Kaggle"]
 };
@@ -46,6 +46,6 @@ export const education = [
     degree: "B.Tech in Computer Science / Data Science",
     school: "Rishihood University, Sonipat",
     duration: "2024 – 2028",
-    details: "CGPA: 8.9 / 10.0"
+    details: "CGPA: 7.5 / 10.0"
   }
 ];
