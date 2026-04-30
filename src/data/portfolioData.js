@@ -38,7 +38,7 @@ export const projects = [
     tech: ["Google Sheets", "Data Cleaning", "EDA", "Dashboarding"],
     description: "Analyzed Netflix dataset to uncover insights into content trends, genre distribution, and viewer preferences. Built an interactive dashboard to visualize key metrics such as content type, release trends, ratings, and regional distribution",
     link: "https://github.com/Chait0001/Section_A_G-1_Netflix-Style-User-Behavior-Dataset-.git",
-    image: "/assets/Netflix.png"
+    image: "/assets/AQI_Dashboard.jpeg"
   },
   {
     id: 4,
