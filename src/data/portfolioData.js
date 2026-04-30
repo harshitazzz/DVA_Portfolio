@@ -38,7 +38,7 @@ export const projects = [
     tech: ["Google Sheets", "Data Cleaning", "EDA", "Dashboarding"],
     description: "Analyzed Netflix dataset to uncover insights into content trends, genre distribution, and viewer preferences. Built an interactive dashboard to visualize key metrics such as content type, release trends, ratings, and regional distribution",
     link: "https://github.com/Chait0001/Section_A_G-1_Netflix-Style-User-Behavior-Dataset-.git",
-    image: "/assets/AQI_Dashboard.jpeg"
+    image: "/assets/Netflix.png"
   },
   {
     id: 4,
@@ -47,7 +47,7 @@ export const projects = [
     tech: ["Python", "Pandas", "EDA", "Tableau", "Visualization"],
     description: "Analyzed Indian Air Quality Index (AQI) data to identify pollution trends, high-risk regions, and temporal patterns. Developed an interactive dashboard to visualize key metrics such as AQI levels across cities, seasonal variations, and pollutant distribution.",
     link: "https://github.com/3ncryptor/DVA_Capstone_2",
-    image: "https://images.unsplash.com/photo-1590210315325-d41f1775178b?auto=format&fit=crop&q=80&w=800" // Placeholder for now
+    image: "/assets/AQI_Dashboard.jpeg" // Placeholder for now
   }
 
 ];
