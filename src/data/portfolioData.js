@@ -20,7 +20,7 @@ export const projects = [
     tech: ["Google Sheets", "Data Cleaning", "EDA", "Dashboarding"],
     description: "Analyzed 14,000+ loan records to identify default risk patterns and high-risk borrower segments. Developed interactive KPI dashboards with borrower segmentation, trend analysis, and actionable insights to support data-driven decision-making for loan approval and risk mitigation strategies.",
     link: "https://github.com/chinmay7980/SectionA_Group12_Loan_Default_Risk_Analysis_Dashboard",
-    image: "./assets/Loan_Dashboard.png"
+    image: "/assets/Loan_Dashboard.png"
   },
   {
     id: 2,
@@ -29,7 +29,7 @@ export const projects = [
     tech: ["Python", "Pandas", "EDA", "Tableau", "Visualization"],
     description: "I built an interactive Tableau dashboard to analyze police shootings in the United States. The dashboard provides insights into key patterns such as the distribution of incidents across racial groups (Black and White populations), age demographics of individuals involved, and temporal trends in the data.",
     link: "https://github.com/Ranvendra/A_G8_PoliceShootingsAnalysis",
-    image: "./assets/Police_Dashboard.jpeg" // Placeholder for now
+    image: "/assets/Police_Dashboard.jpeg" // Placeholder for now
   },
   {
     id: 3,
@@ -38,7 +38,7 @@ export const projects = [
     tech: ["Google Sheets", "Data Cleaning", "EDA", "Dashboarding"],
     description: "Analyzed Netflix dataset to uncover insights into content trends, genre distribution, and viewer preferences. Built an interactive dashboard to visualize key metrics such as content type, release trends, ratings, and regional distribution",
     link: "https://github.com/Chait0001/Section_A_G-1_Netflix-Style-User-Behavior-Dataset-.git",
-    image: "./assets/Police_Dashboard.jpeg"
+    image: "/assets/Netflix.png"
   },
   {
     id: 4,
