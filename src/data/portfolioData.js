@@ -20,7 +20,7 @@ export const projects = [
     tech: ["Google Sheets", "Data Cleaning", "EDA", "Dashboarding"],
     description: "Analyzed 14,000+ loan records to identify default risk patterns and high-risk borrower segments. Developed interactive KPI dashboards with borrower segmentation, trend analysis, and actionable insights to support data-driven decision-making for loan approval and risk mitigation strategies.",
     link: "https://github.com/chinmay7980/SectionA_Group12_Loan_Default_Risk_Analysis_Dashboard",
-    image: "./assets/Police_Dashboard.jpeg"
+    image: "./assets/Loan_Dashboard.png"
   },
   {
     id: 2,
@@ -29,7 +29,7 @@ export const projects = [
     tech: ["Python", "Pandas", "EDA", "Tableau", "Visualization"],
     description: "I built an interactive Tableau dashboard to analyze police shootings in the United States. The dashboard provides insights into key patterns such as the distribution of incidents across racial groups (Black and White populations), age demographics of individuals involved, and temporal trends in the data.",
     link: "https://github.com/Ranvendra/A_G8_PoliceShootingsAnalysis",
-    image: "https://images.unsplash.com/photo-1590210315325-d41f1775178b?auto=format&fit=crop&q=80&w=800" // Placeholder for now
+    image: "./assets/Police_Dashboard.jpeg" // Placeholder for now
   },
   {
     id: 3,
@@ -49,6 +49,7 @@ export const projects = [
     link: "https://github.com/3ncryptor/DVA_Capstone_2",
     image: "https://images.unsplash.com/photo-1590210315325-d41f1775178b?auto=format&fit=crop&q=80&w=800" // Placeholder for now
   }
+
 ];
 
 export const skills = {
@@ -67,3 +68,5 @@ export const education = [
     details: "CGPA: 7.5 / 10.0"
   }
 ];
+
+
